@@ -1,0 +1,67 @@
+html{
+    background-color: bisque;
+    color: maroon;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+h2{
+    display: block;
+    margin-left: 5%;   
+}
+
+h3{
+    margin-left: 10%;
+}
+
+ol{
+    margin-left: 15%;
+}
+
+#one{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+#two{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+#three{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+#four{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+#five{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+.about{
+    color: maroon;
+    padding-top: 15%;
+}
+
+.contact{
+    color: maroon;
+    padding-left: 86.5%;
+    position: absolute;
+    top: 330Px;
+}
+
+footer{
+    color: maroon;
+    text-align: center;
+    padding-top: 20%;
+}

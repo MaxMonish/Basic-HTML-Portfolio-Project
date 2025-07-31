@@ -1,0 +1,19 @@
+html{
+    background-color: bisque;
+    color: maroon;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+
+p{
+    color: dimgray;
+    font-size: large;
+    display: block;
+}
+
+footer{
+    color: maroon;
+    text-align: center;
+    padding-top: 33%;
+}
